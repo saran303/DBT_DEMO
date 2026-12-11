@@ -1,0 +1,3 @@
+SELECT *
+FROM {{ source('DEMO', 'WEATHERTABLE') }}
+LIMIT 10
